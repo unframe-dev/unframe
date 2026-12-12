@@ -25,14 +25,14 @@
   },
   "dependencies": {
     "@jridgewell/trace-mapping": "0.3.31",
-    "@noble/hashes": "2.4.0",
+    "@noble/hashes": "2.5.0",
     "@unframe-dev/build": "workspace:*",
     "@unframe-dev/compiler": "workspace:*",
     "@unframe-dev/presentation": "workspace:*",
     "@unframe-dev/worker-host": "workspace:*",
     "playwright-core": "1.62.1",
     "pngjs": "7.0.0",
-    "rolldown": "1.2.16",
+    "rolldown": "1.5.0",
     "zod": "4.4.3"
   },
   "devDependencies": {

@@ -25,7 +25,7 @@
     "check": "pnpm typecheck && pnpm lint && pnpm test && pnpm build"
   },
   "dependencies": {
-    "@noble/hashes": "2.4.0",
+    "@noble/hashes": "2.5.0",
     "@unframe-dev/artifacts": "workspace:*",
     "@unframe-dev/authoring": "workspace:*",
     "@unframe-dev/compiler": "workspace:*",

@@ -17,7 +17,7 @@
     "@unframe-dev/artifacts": "workspace:*",
     "@unframe-dev/contracts": "workspace:*",
     "better-auth": "1.7.1",
-    "hono": "^4.13.1"
+    "hono": "^5.0.0"
   },
   "devDependencies": {
     "@unframe-dev/config": "workspace:*",

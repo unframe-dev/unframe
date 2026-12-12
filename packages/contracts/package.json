@@ -42,7 +42,7 @@
     "check:presentation-fixtures": "tsx scripts/generate-presentation-fixture-hashes.ts --check"
   },
   "dependencies": {
-    "@noble/hashes": "2.4.0",
+    "@noble/hashes": "2.5.0",
     "canonicalize": "5.1.0",
     "long": "5.3.2",
     "protobufjs": "7.5.6",
