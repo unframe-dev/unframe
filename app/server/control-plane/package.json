@@ -33,11 +33,11 @@
     "aws4fetch": "1.0.20",
     "better-auth": "1.7.1",
     "drizzle-orm": "0.45.4",
-    "hono": "^4.13.1",
+    "hono": "^5.0.0",
     "pngjs": "7.0.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-email": "6.11.6",
+    "react-email": "6.11.20",
     "zod": "4.4.3"
   },
   "devDependencies": {
