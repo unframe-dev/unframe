@@ -24,13 +24,13 @@
     "prepack": "pnpm --config.verify-deps-before-run=false run build:distribution"
   },
   "dependencies": {
-    "@base-ui/react": "1.9.0",
+    "@base-ui/react": "1.10.0",
     "@phosphor-icons/react": "2.1.10",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
-    "react-resizable-panels": "4.16.1",
+    "react-resizable-panels": "4.27.5",
     "zod": "4.4.3",
-    "zustand": "5.0.16"
+    "zustand": "5.1.0"
   },
   "devDependencies": {
     "@tailwindcss/vite": "4.3.3",
